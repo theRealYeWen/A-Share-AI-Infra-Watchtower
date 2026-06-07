@@ -1,0 +1,78 @@
+signals:
+  buy_candidate: 80
+  watch_closely: 70
+  tracking_only: 60
+
+valuation:
+  max_score: 30
+  min_history_days: 252
+  target_history_days: 756
+  pe_ttm:
+    p60_points: 10
+    p80_points: 5
+  pb:
+    p60_points: 5
+    p80_points: 2
+  ps_ttm:
+    p60_points: 5
+    p80_points: 2
+  growth_adjusted:
+    good_ratio: 1.2
+    fair_ratio: 1.8
+    good_points: 10
+    fair_points: 5
+
+price:
+  max_score: 30
+  ma_windows: [20, 60, 120]
+  high_window_days: 252
+  long_trend_points: 5
+  entry_zone:
+    lower: -0.05
+    upper: 0.08
+    points: 10
+    deep_pullback_lower: -0.10
+    deep_pullback_upper: -0.05
+    deep_pullback_points: 5
+    extended_upper: 0.15
+    extended_points: 3
+  pullback:
+    ideal_lower: 0.15
+    ideal_upper: 0.30
+    ideal_points: 10
+    shallow_lower: 0.08
+    shallow_upper: 0.15
+    shallow_points: 5
+    chasing_drawdown: 0.05
+  volume:
+    pullback_points: 5
+    breakout_points: 5
+    breakout_multiplier: 1.5
+    recent_days: 5
+    baseline_days: 20
+
+financial:
+  max_score: 40
+  revenue_growth:
+    good: 20
+    fair: 10
+    good_points: 10
+    fair_points: 5
+  profit_growth:
+    good: 20
+    fair: 10
+    good_points: 10
+    fair_points: 5
+  gross_margin:
+    improve_points: 8
+    mild_decline_pp: 2
+    mild_decline_points: 4
+  cashflow:
+    positive_points: 7
+  inventory_receivables:
+    points: 5
+    max_growth_multiple: 1.5
+    neutral_missing_points: 2
+
+alerts:
+  financial_score_delta: 10
